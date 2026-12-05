@@ -374,7 +374,7 @@ if not h1 or text(h1.group(1)) != name:
     bad(f"the page's heading is {h1 and text(h1.group(1))!r}, not {name!r}")
 if "Postgres on Cloudflare" in page:
     bad("the page still carries the baseline's name")
-for email in ("rauchg@vercel.com", "lee@vercel.com", "stey@vercel.com"):
+for email in ("amara@example.com", "kenji@example.com", "sofia@example.com"):
     if email not in page:
         bad(f"the page does not list the seeded {email}")
 if 'href="https://github.com/vercel/examples/tree/main/storage/postgres-drizzle"' not in page:
@@ -394,7 +394,8 @@ if s != 200 or json.loads(body) != {"ok": True, "database": "reachable", "schema
 
 # ── the static assets and the not-found page ─────────────────────────────
 for path, kind in (("/orunbase.svg", "image/svg+xml"), ("/github.svg", "image/svg+xml"),
-                   ("/favicon.ico", "image/"), ("/opengraph-image.png", "image/png")):
+                   ("/favicon.ico", "image/"), ("/opengraph-image.png", "image/png"),
+                   ("/avatars/amara.svg", "image/svg+xml")):
     s, h, body = req(path)
     if s != 200 or not h.get("content-type", "").startswith(kind) or not body:
         bad(f"{path} answered {s} {h.get('content-type')}")
