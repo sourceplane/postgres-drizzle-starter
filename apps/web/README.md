@@ -1,7 +1,7 @@
 # @app/web — the Postgres + Drizzle page on Cloudflare Workers
 
-Vercel's [Postgres + Drizzle Next.js Starter](https://github.com/vercel/examples/tree/main/storage/postgres-drizzle)
-([demo](https://postgres-drizzle.vercel.app/)): one page that selects every
+Vercel's [Postgres + Drizzle Next.js Starter](https://github.com/vercel/examples/tree/main/storage/postgres-drizzle):
+one page that selects every
 row of a `profiles` table through [Drizzle](https://github.com/drizzle-team/drizzle-orm)
 and shows how long the query took. Here it is built by
 [`@opennextjs/cloudflare`](https://opennext.js.org/cloudflare) into one
